@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #F7F4EE;
+  --color-sand: #EFEAE0;
+  --color-paper: #FBF9F5;
+  --color-border-warm: #E2DBD0;
+  --color-forest: #1F3D2B;
+  --color-forest-dark: #152B1E;
+  --color-forest-soft: #E7EFE9;
+  --color-logo-green: #2E4604;
+  --color-honey: #B06D3B;
+  --color-honey-dark: #8F5227;
+  --color-honey-soft: #F5EAD8;
+  --color-ink: #231F1C;
+  --color-olive: #5C564E;
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F7F4EE;
+  color: #231F1C;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Subtle organic grain border utility */
+.card-warm {
+  background-color: #FBF9F5;
+  border: 1px solid #E2DBD0;
+}
